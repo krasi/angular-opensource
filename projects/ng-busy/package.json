@@ -1,12 +1,12 @@
 {
   "name": "ng-busy",
-  "version": "8.0.0",
+  "version": "9.0.0",
   "description": "Show busy/loading indicators on any promise or subscription",
   "author": "victos",
   "license": "MIT",
   "scripts": {
     "prebuild": "rimraf ../../dist/ng-busy",
-    "build": "ng build ng-busy --prod",
+    "build": "node init && ng build ng-busy --prod",
     "postbuild": "lessc src/lib/style/busy.less ../../dist/ng-busy/src/style/busy.css",
     "publish": "npm run build && npm publish ../../dist/ng-busy"
   },
